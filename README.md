@@ -28,7 +28,7 @@ Copy `.env.example` to `.env.local` and set `NEXT_PUBLIC_SITE_URL` to the real d
 
 ## Get listed on Google
 
-1. Deploy the site on a real domain (for example `https://nexisfitness.com`).
+1. Deploy the site on a real domain (for example `https://www.nexisfitness.com`; use the exact address your domain redirects to).
 2. Set `NEXT_PUBLIC_SITE_URL` to that domain and redeploy.
 3. Open [Google Search Console](https://search.google.com/search-console), add the domain or URL prefix property.
 4. Paste the HTML-tag verification code into `NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION`, redeploy, then click Verify.
