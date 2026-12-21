@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Outfit, Syne } from "next/font/google";
+import Script from "next/script";
 import { JsonLd } from "@/components/JsonLd";
 import { site } from "@/content/site";
 import { organizationJsonLd, websiteJsonLd } from "@/lib/schema";
@@ -17,6 +18,9 @@ const syne = Syne({
   variable: "--font-syne",
   display: "swap",
 });
+
+// Google Tag Manager container for Google Analytics. Override with NEXT_PUBLIC_GTM_ID.
+const googleTagId = process.env.NEXT_PUBLIC_GTM_ID?.trim() || "GTM-57JS7XQS";
 
 const title = "Gym Software in Nepal | Nexfit Gym Management System";
 
@@ -61,19 +65,29 @@ export const metadata: Metadata = {
       "max-video-preview": -1,
     },
   },
-  ...(process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION
-    ? {
-        verification: {
-          google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION,
-        },
-      }
-    : {}),
+  verification: {
+    // Google Search Console HTML-tag code. Set NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION to override.
+    google:
+      process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION?.trim() ||
+      "JVb4LDDdJNQC5o5_KP2wtsJCx0U-p7-xADKh0D71qlo",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={`${outfit.variable} ${syne.variable} h-full antialiased`}>
       <body className="flex min-h-full flex-col bg-background font-sans text-foreground">
+        <Script id="google-tag-init" strategy="afterInteractive">
+          {`window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });`}
+        </Script>
+        <Script
+          id="google-tag-manager"
+          src={`https://www.googletagmanager.com/gtm.js?id=${googleTagId}`}
+          strategy="afterInteractive"
+        />
         <JsonLd data={organizationJsonLd()} />
         <JsonLd data={websiteJsonLd()} />
         {children}
