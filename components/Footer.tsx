@@ -1,3 +1,4 @@
+import { resources } from "@/content/resources";
 import Link from "next/link";
 import { nav, site } from "@/content/site";
 import type { Post } from "@/content/types";
@@ -16,7 +17,7 @@ export function Footer({ posts }: { posts: Post[] }) {
         <div>
           <p className="text-xs font-semibold uppercase tracking-[0.18em] text-lime">On this site</p>
           <ul className="mt-4 grid gap-2 text-sm text-muted">
-            {nav.map((item) => (
+            {[...nav, ...resources].map((item) => (
               <li key={item.href}>
                 <Link href={item.href} className="hover:text-foreground">
                   {item.label}
