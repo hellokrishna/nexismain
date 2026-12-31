@@ -58,6 +58,7 @@ export default async function Guide() {
       </ol>
       <div className="flex flex-wrap items-center gap-6 pt-5 font-semibold">
         <a href={site.portal.register} className="rounded-full bg-lime px-6 py-3 text-background">Try the free demo</a>
+        <Link href="/gym-software-price-nepal" className="text-lime hover:underline">Calculate first-year costs</Link>
         <Link href="/#packages" className="text-lime hover:underline">Full feature lists</Link>
         <Link href="/gym-owners" className="text-lime hover:underline">Gym owner portal</Link>
       </div>

@@ -12,6 +12,7 @@ export function Pricing({ packages }: { packages: Package[] }) {
             software is unlimited members: Rs 1,500 a month, or the yearly price on the card.
           </p>
         </SectionHeading>
+        <a href="/gym-software-price-nepal" className="mt-5 mr-6 inline-block font-semibold text-lime hover:underline">Calculate first-year costs →</a>
         <a className="mt-5 inline-block text-lime hover:underline" href="/gym-management-software-nepal">How to choose gym management software in Nepal →</a>
         <ul className="mt-12 grid gap-4 lg:grid-cols-2">
           {packages.map((item) => (
