@@ -67,9 +67,11 @@ export const metadata: Metadata = {
   },
   verification: {
     // Google Search Console HTML-tag code. Set NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION to override.
-    google:
+    google: [
       process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION?.trim() ||
       "JVb4LDDdJNQC5o5_KP2wtsJCx0U-p7-xADKh0D71qlo",
+      "_xr7lIIOzm6V2hg1aMJ-f4rHTAdb5IAA2bfOzYU8DHk",
+    ],
   },
 };
 
