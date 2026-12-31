@@ -79,6 +79,7 @@ export default function OwnerPortal() {
         </section>
       ))}
       <div className="mt-10 flex flex-wrap gap-6 text-lime underline underline-offset-4">
+        <Link href="/gym-billing-software">Check daily cash totals</Link>
         <Link href="/#packages">Compare Nexfit plans</Link>
         <Link href="/#contact">Talk to Nexis</Link>
         <Link href="/blog">Read gym management guides</Link>

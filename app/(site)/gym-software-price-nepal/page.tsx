@@ -34,6 +34,7 @@ export default async function Prices() {
       <div className="mt-10 flex flex-wrap items-center gap-6 font-semibold">
         <Link className="rounded-full bg-lime px-6 py-3 text-background" href="/#contact">Request a quote</Link>
         <Link className="text-lime hover:underline" href="/gym-management-software-nepal">Choose a device</Link>
+        <Link className="text-lime hover:underline" href="/gym-billing-software">Explore gym billing</Link>
         <Link className="text-lime hover:underline" href="/#packages">Compare features</Link>
       </div>
     </article>
