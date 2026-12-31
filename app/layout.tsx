@@ -22,7 +22,7 @@ const syne = Syne({
 // Google Tag Manager container for Google Analytics. Override with NEXT_PUBLIC_GTM_ID.
 const googleTagId = process.env.NEXT_PUBLIC_GTM_ID?.trim() || "GTM-57JS7XQS";
 
-const title = "Gym Software in Nepal | Nexfit Gym Management System";
+const title = "Nexfit by Nexis | Gym Management Software in Nepal";
 
 export const viewport: Viewport = {
   themeColor: "#0c0e0b",

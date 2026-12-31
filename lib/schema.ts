@@ -18,7 +18,8 @@ export function organizationJsonLd() {
   return {
     "@context": "https://schema.org",
     "@type": "Organization",
-    name: site.name,
+    name: "Nexis",
+    "@id": getSiteUrl() + "/#organization",
     url,
     logo: `${url}/brand/nexis-logo.png`,
     email: site.email,
@@ -39,7 +40,8 @@ export function websiteJsonLd() {
     inLanguage: "en-NP",
     publisher: {
       "@type": "Organization",
-      name: site.name,
+      name: "Nexis",
+      "@id": getSiteUrl() + "/#organization",
       url,
     },
   };
@@ -53,6 +55,7 @@ export function softwareJsonLd() {
     name: site.name,
     applicationCategory: "BusinessApplication",
     applicationSubCategory: "Gym management software",
+    provider: { "@id": getSiteUrl() + "/#organization" },
     operatingSystem: "Web",
     url,
     description: site.description,
@@ -112,7 +115,8 @@ export function articleJsonLd(post: Post) {
     },
     publisher: {
       "@type": "Organization",
-      name: site.name,
+      name: "Nexis",
+      "@id": getSiteUrl() + "/#organization",
       url: getSiteUrl(),
     },
   };

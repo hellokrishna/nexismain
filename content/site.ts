@@ -1,7 +1,7 @@
 export const site = {
   name: "Nexfit",
   description:
-    "Nexfit is the best gym software and complete gym software for Nepal. Cloud-based gym management for members, the door, accounting, and analytics on one desk in Kathmandu, Chitwan, and across Nepal.",
+    "Nexfit by Nexis helps gyms in Nepal manage memberships, track attendance, collect fees and follow up on renewals. Explore the dashboard, compare plans and try a demo.",
   email: "nexisnepal@gmail.com",
   locale: "en_NP",
   portal: {

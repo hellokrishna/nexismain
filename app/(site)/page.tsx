@@ -21,10 +21,10 @@ import { faqJsonLd, softwareJsonLd } from "@/lib/schema";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Gym Software in Nepal | Nexfit Gym Management System",
+    absolute: "Nexfit by Nexis | Gym Management Software in Nepal",
   },
   description:
-    "Nexfit is the best gym software and complete gym software in Nepal. Cloud-based gym management for Kathmandu, Chitwan, and gyms across Nepal: members, door access, accounting, and analytics on one desk.",
+    "Nexfit by Nexis helps gyms in Nepal manage memberships, track attendance, collect fees and follow up on renewals. Explore the dashboard, compare plans and try a demo.",
   keywords: [
     "gym software",
     "best gym software",
@@ -40,9 +40,9 @@ export const metadata: Metadata = {
   alternates: { canonical: "/" },
   openGraph: {
     url: "/",
-    title: "Best Gym Software in Nepal | Nexfit",
+    title: "Nexfit by Nexis | Gym Management Software in Nepal",
     description:
-      "Best gym software and complete gym software for Kathmandu, Chitwan, and gyms across Nepal.",
+      "Manage check-ins, payments and membership renewals with Nexfit by Nexis.",
   },
 };
 

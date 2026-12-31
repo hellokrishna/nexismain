@@ -1,5 +1,8 @@
 export function getSiteUrl() {
-  // The live site redirects nexisfitness.com to www, so use www for canonicals and the sitemap.
-  const value = process.env.NEXT_PUBLIC_SITE_URL?.trim() || "https://www.nexisfitness.com";
+  const value = process.env.NEXT_PUBLIC_SITE_URL?.trim() || "https://software.nexisfitness.com";
+  // Older production settings pointed the software site at the member network.
+  if (/^https?:\/\/(www\.)?nexisfitness\.com\/?$/i.test(value)) {
+    return "https://software.nexisfitness.com";
+  }
   return value.replace(/\/$/, "");
 }
