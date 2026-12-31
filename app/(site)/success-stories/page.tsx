@@ -1,3 +1,4 @@
+import { FeedbackForm } from "./FeedbackForm";
 import type { Metadata } from "next";
 import { ResourcePage } from "@/components/ResourcePage";
 import { getClients, getReviews } from "@/lib/cms";
@@ -14,15 +15,15 @@ export const metadata: Metadata = {
 export default async function Page() {
   const [clients, reviews] = await Promise.all([getClients(), getReviews()]);
   return (
-    <ResourcePage
+    <><ResourcePage
       label="Client gyms"
       heading="Gyms using Nexfit in Nepal"
       intro="Meet gyms listed by Nexis and read their feedback as it becomes available."
       sections={[]}
       question="Share your gym’s experience"
       answer="Tell us what changed at your front desk. Include a date range, how you measured the change and what you are comfortable publishing. Please leave out individual member details."
-      href="/#contact"
-      action="Share a story"
+      href="#feedback"
+      action="Give feedback"
     >
       <ul className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {clients.map(gym => <li key={gym.id} className="rounded-2xl border border-line bg-card p-6">
@@ -36,6 +37,6 @@ export default async function Page() {
           <figcaption className="mt-3 text-muted">{[review.name,review.role,review.gym].filter(Boolean).join(" · ")}</figcaption>
         </figure>
       ))}
-    </ResourcePage>
+    </ResourcePage><FeedbackForm /></>
   );
 }
