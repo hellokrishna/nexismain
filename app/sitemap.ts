@@ -8,6 +8,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const latest = posts.reduce((current, post) => (post.updated > current ? post.updated : current), "2026-09-16");
 
   return [
+    { url: siteUrl + "/gym-management-software-nepal", changeFrequency: "monthly", priority: 0.9 },
     { url: siteUrl + "/gym-owners", changeFrequency: "monthly", priority: 0.9 },
     {
       url: siteUrl,
